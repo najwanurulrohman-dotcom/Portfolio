@@ -1,0 +1,41 @@
+//An implementation of simple calculator for only two numbers after relearn java (I literally forgot everything)
+
+import java.util.*;
+
+public class CalculatorFirst{
+  public static void main (String[] args) {
+
+    int result;
+
+    Scanner in = new Scanner (System.in);
+
+    System.out.println("Calculator");
+
+    System.out.print("Enter the first number: ");
+    int a = in.nextInt();
+
+    System.out.print("\nEnter the second number: ");
+    int b = in.nextInt();
+
+    System.out.print("Choose operation (A -> + | B -> - | C -> * | D -> / ): ");
+    char c = in.next().charAt(0);
+
+    if (c == 'A')
+      result = a+b;
+    
+    else if (c == 'B')
+      result = a-b;
+
+    else if (c == 'C')
+      result = a*b;
+
+    else if (c == 'D')
+      result = a/b;
+
+    else {
+      System.out.print("Too bad, you enter wrong. No retry.");
+      return;
+        }
+    System.out.print("\nResult: " + result);
+  }
+}
